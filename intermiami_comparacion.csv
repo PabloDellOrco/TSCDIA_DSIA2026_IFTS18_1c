@@ -1,0 +1,11 @@
+"categoria","valor"
+"partidos_ganados_antes",1
+"partidos_ganados_despues",10
+"goles_favor_antes",8
+"goles_favor_despues",37
+"min_goles_favor_antes",0
+"max_goles_favor_antes",2
+"min_goles_favor_despues",2
+"max_goles_favor_despues",6
+"porcentaje_cambio_ganados",9
+"porcentaje_cambio_goles_favor",3.625
